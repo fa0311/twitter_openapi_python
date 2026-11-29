@@ -36,7 +36,13 @@ class TestTimelineMessagePromptButtonAction(unittest.TestCase):
         model = TimelineMessagePromptButtonAction()
         if include_optional:
             return TimelineMessagePromptButtonAction(
+                client_event_info = twitter_openapi_python_generated.models.cta_client_event_info.CtaClientEventInfo(
+                    action = '', ),
                 dismiss_on_click = True,
+                on_click_callbacks = [
+                    twitter_openapi_python_generated.models.callback.Callback(
+                        endpoint = '', )
+                    ],
                 url = ''
             )
         else:

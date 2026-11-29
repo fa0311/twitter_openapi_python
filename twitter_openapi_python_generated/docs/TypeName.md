@@ -15,6 +15,8 @@
 
 * `TIMELINEEVENTSUMMARY` (value: `'TimelineEventSummary'`)
 
+* `TIMELINESMARTTAG` (value: `'TimelineSmartTag'`)
+
 * `AITREND` (value: `'AiTrend'`)
 
 * `TIMELINERICHTEXT` (value: `'TimelineRichText'`)

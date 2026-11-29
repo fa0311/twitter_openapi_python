@@ -7,6 +7,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **typename** | [**TypeName**](TypeName.md) |  | 
 **content** | [**TimelineMessagePromptContent**](TimelineMessagePromptContent.md) |  | 
+**impression_callbacks** | [**List[Callback]**](Callback.md) |  | [optional] 
 **item_type** | [**ContentItemType**](ContentItemType.md) |  | 
 
 ## Example

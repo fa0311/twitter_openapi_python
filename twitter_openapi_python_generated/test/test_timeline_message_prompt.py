@@ -51,12 +51,41 @@ class TestTimelineMessagePrompt(unittest.TestCase):
                         text = '', ), 
                     body_text = '', 
                     content_type = '', 
+                    header_image = twitter_openapi_python_generated.models.timeline_message_prompt_image.TimelineMessagePromptImage(
+                        image_variants = [
+                            twitter_openapi_python_generated.models.timeline_message_prompt_image_variant.TimelineMessagePromptImageVariant(
+                                height = 56, 
+                                url = '', 
+                                width = 56, )
+                            ], ), 
+                    header_rich_text = twitter_openapi_python_generated.models.timeline_message_prompt_rich_text.TimelineMessagePromptRichText(
+                        entities = [
+                            twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity.TimelineMessagePromptRichTextEntity(
+                                from_index = 56, 
+                                ref = twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity_ref.TimelineMessagePromptRichTextEntityRef(
+                                    type = 'TimelineUrl', 
+                                    url = '', 
+                                    url_type = 'ExternalUrl', ), 
+                                to_index = 56, )
+                            ], 
+                        text = '', ), 
                     header_text = '', 
+                    optional_header_text = '', 
                     primary_button_action = twitter_openapi_python_generated.models.timeline_message_prompt_button.TimelineMessagePromptButton(
                         action = twitter_openapi_python_generated.models.timeline_message_prompt_button_action.TimelineMessagePromptButtonAction(
+                            client_event_info = twitter_openapi_python_generated.models.cta_client_event_info.CtaClientEventInfo(
+                                action = '', ), 
                             dismiss_on_click = True, 
+                            on_click_callbacks = [
+                                twitter_openapi_python_generated.models.callback.Callback(
+                                    endpoint = '', )
+                                ], 
                             url = '', ), 
                         text = '', ), ),
+                impression_callbacks = [
+                    twitter_openapi_python_generated.models.callback.Callback(
+                        endpoint = '', )
+                    ],
                 item_type = 'TimelineTweet'
             )
         else:
@@ -76,10 +105,35 @@ class TestTimelineMessagePrompt(unittest.TestCase):
                         text = '', ), 
                     body_text = '', 
                     content_type = '', 
+                    header_image = twitter_openapi_python_generated.models.timeline_message_prompt_image.TimelineMessagePromptImage(
+                        image_variants = [
+                            twitter_openapi_python_generated.models.timeline_message_prompt_image_variant.TimelineMessagePromptImageVariant(
+                                height = 56, 
+                                url = '', 
+                                width = 56, )
+                            ], ), 
+                    header_rich_text = twitter_openapi_python_generated.models.timeline_message_prompt_rich_text.TimelineMessagePromptRichText(
+                        entities = [
+                            twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity.TimelineMessagePromptRichTextEntity(
+                                from_index = 56, 
+                                ref = twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity_ref.TimelineMessagePromptRichTextEntityRef(
+                                    type = 'TimelineUrl', 
+                                    url = '', 
+                                    url_type = 'ExternalUrl', ), 
+                                to_index = 56, )
+                            ], 
+                        text = '', ), 
                     header_text = '', 
+                    optional_header_text = '', 
                     primary_button_action = twitter_openapi_python_generated.models.timeline_message_prompt_button.TimelineMessagePromptButton(
                         action = twitter_openapi_python_generated.models.timeline_message_prompt_button_action.TimelineMessagePromptButtonAction(
+                            client_event_info = twitter_openapi_python_generated.models.cta_client_event_info.CtaClientEventInfo(
+                                action = '', ), 
                             dismiss_on_click = True, 
+                            on_click_callbacks = [
+                                twitter_openapi_python_generated.models.callback.Callback(
+                                    endpoint = '', )
+                                ], 
                             url = '', ), 
                         text = '', ), ),
                 item_type = 'TimelineTweet',

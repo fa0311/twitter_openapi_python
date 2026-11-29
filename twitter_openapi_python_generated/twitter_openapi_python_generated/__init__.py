@@ -533,6 +533,8 @@ __all__ = [
     "TimelineMessagePromptButton",
     "TimelineMessagePromptButtonAction",
     "TimelineMessagePromptContent",
+    "TimelineMessagePromptImage",
+    "TimelineMessagePromptImageVariant",
     "TimelineMessagePromptRichText",
     "TimelineMessagePromptRichTextEntity",
     "TimelineMessagePromptRichTextEntityRef",
@@ -551,6 +553,7 @@ __all__ = [
     "TimelineShowAlertIconDisplayInfo",
     "TimelineShowAlertRichText",
     "TimelineShowCover",
+    "TimelineSmartTag",
     "TimelineTerminateTimeline",
     "TimelineTimelineCursor",
     "TimelineTimelineItem",
@@ -1227,6 +1230,8 @@ from twitter_openapi_python_generated.models.timeline_message_prompt import Time
 from twitter_openapi_python_generated.models.timeline_message_prompt_button import TimelineMessagePromptButton as TimelineMessagePromptButton
 from twitter_openapi_python_generated.models.timeline_message_prompt_button_action import TimelineMessagePromptButtonAction as TimelineMessagePromptButtonAction
 from twitter_openapi_python_generated.models.timeline_message_prompt_content import TimelineMessagePromptContent as TimelineMessagePromptContent
+from twitter_openapi_python_generated.models.timeline_message_prompt_image import TimelineMessagePromptImage as TimelineMessagePromptImage
+from twitter_openapi_python_generated.models.timeline_message_prompt_image_variant import TimelineMessagePromptImageVariant as TimelineMessagePromptImageVariant
 from twitter_openapi_python_generated.models.timeline_message_prompt_rich_text import TimelineMessagePromptRichText as TimelineMessagePromptRichText
 from twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity import TimelineMessagePromptRichTextEntity as TimelineMessagePromptRichTextEntity
 from twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity_ref import TimelineMessagePromptRichTextEntityRef as TimelineMessagePromptRichTextEntityRef
@@ -1245,6 +1250,7 @@ from twitter_openapi_python_generated.models.timeline_show_alert_color_config im
 from twitter_openapi_python_generated.models.timeline_show_alert_icon_display_info import TimelineShowAlertIconDisplayInfo as TimelineShowAlertIconDisplayInfo
 from twitter_openapi_python_generated.models.timeline_show_alert_rich_text import TimelineShowAlertRichText as TimelineShowAlertRichText
 from twitter_openapi_python_generated.models.timeline_show_cover import TimelineShowCover as TimelineShowCover
+from twitter_openapi_python_generated.models.timeline_smart_tag import TimelineSmartTag as TimelineSmartTag
 from twitter_openapi_python_generated.models.timeline_terminate_timeline import TimelineTerminateTimeline as TimelineTerminateTimeline
 from twitter_openapi_python_generated.models.timeline_timeline_cursor import TimelineTimelineCursor as TimelineTimelineCursor
 from twitter_openapi_python_generated.models.timeline_timeline_item import TimelineTimelineItem as TimelineTimelineItem

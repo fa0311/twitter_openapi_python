@@ -5,7 +5,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**client_event_info** | [**CtaClientEventInfo**](CtaClientEventInfo.md) |  | [optional] 
 **dismiss_on_click** | **bool** |  | 
+**on_click_callbacks** | [**List[Callback]**](Callback.md) |  | [optional] 
 **url** | **str** |  | 
 
 ## Example

@@ -33,6 +33,7 @@ class TypeName(str, Enum):
     TIMELINETWITTERLIST = 'TimelineTwitterList'
     TIMELINELABEL = 'TimelineLabel'
     TIMELINEEVENTSUMMARY = 'TimelineEventSummary'
+    TIMELINESMARTTAG = 'TimelineSmartTag'
     AITREND = 'AiTrend'
     TIMELINERICHTEXT = 'TimelineRichText'
     TIMELINETIMELINEITEM = 'TimelineTimelineItem'

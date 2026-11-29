@@ -40,6 +40,7 @@ class ContentItemType(str, Enum):
     TIMELINETWITTERLIST = 'TimelineTwitterList'
     TIMELINELABEL = 'TimelineLabel'
     TIMELINEEVENTSUMMARY = 'TimelineEventSummary'
+    TIMELINESMARTTAG = 'TimelineSmartTag'
 
     @classmethod
     def from_json(cls, json_str: str) -> Self:
