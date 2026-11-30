@@ -178,6 +178,7 @@ docs/ContentEntryType.md
 docs/ContentItemType.md
 docs/ContentUnion.md
 docs/ConversationControl.md
+docs/ConversationControlDetails.md
 docs/ConversationDetails.md
 docs/ConversationMetadata.md
 docs/ConversationOwner.md
@@ -499,6 +500,8 @@ docs/TimelineMessagePrompt.md
 docs/TimelineMessagePromptButton.md
 docs/TimelineMessagePromptButtonAction.md
 docs/TimelineMessagePromptContent.md
+docs/TimelineMessagePromptImage.md
+docs/TimelineMessagePromptImageVariant.md
 docs/TimelineMessagePromptRichText.md
 docs/TimelineMessagePromptRichTextEntity.md
 docs/TimelineMessagePromptRichTextEntityRef.md
@@ -517,6 +520,7 @@ docs/TimelineShowAlertColorConfig.md
 docs/TimelineShowAlertIconDisplayInfo.md
 docs/TimelineShowAlertRichText.md
 docs/TimelineShowCover.md
+docs/TimelineSmartTag.md
 docs/TimelineTerminateTimeline.md
 docs/TimelineTimelineCursor.md
 docs/TimelineTimelineItem.md
@@ -862,6 +866,7 @@ test/test_content_entry_type.py
 test/test_content_item_type.py
 test/test_content_union.py
 test/test_conversation_control.py
+test/test_conversation_control_details.py
 test/test_conversation_details.py
 test/test_conversation_metadata.py
 test/test_conversation_owner.py
@@ -1183,6 +1188,8 @@ test/test_timeline_message_prompt.py
 test/test_timeline_message_prompt_button.py
 test/test_timeline_message_prompt_button_action.py
 test/test_timeline_message_prompt_content.py
+test/test_timeline_message_prompt_image.py
+test/test_timeline_message_prompt_image_variant.py
 test/test_timeline_message_prompt_rich_text.py
 test/test_timeline_message_prompt_rich_text_entity.py
 test/test_timeline_message_prompt_rich_text_entity_ref.py
@@ -1201,6 +1208,7 @@ test/test_timeline_show_alert_color_config.py
 test/test_timeline_show_alert_icon_display_info.py
 test/test_timeline_show_alert_rich_text.py
 test/test_timeline_show_cover.py
+test/test_timeline_smart_tag.py
 test/test_timeline_terminate_timeline.py
 test/test_timeline_timeline_cursor.py
 test/test_timeline_timeline_item.py
@@ -1558,6 +1566,7 @@ twitter_openapi_python_generated/models/content_entry_type.py
 twitter_openapi_python_generated/models/content_item_type.py
 twitter_openapi_python_generated/models/content_union.py
 twitter_openapi_python_generated/models/conversation_control.py
+twitter_openapi_python_generated/models/conversation_control_details.py
 twitter_openapi_python_generated/models/conversation_details.py
 twitter_openapi_python_generated/models/conversation_metadata.py
 twitter_openapi_python_generated/models/conversation_owner.py
@@ -1876,6 +1885,8 @@ twitter_openapi_python_generated/models/timeline_message_prompt.py
 twitter_openapi_python_generated/models/timeline_message_prompt_button.py
 twitter_openapi_python_generated/models/timeline_message_prompt_button_action.py
 twitter_openapi_python_generated/models/timeline_message_prompt_content.py
+twitter_openapi_python_generated/models/timeline_message_prompt_image.py
+twitter_openapi_python_generated/models/timeline_message_prompt_image_variant.py
 twitter_openapi_python_generated/models/timeline_message_prompt_rich_text.py
 twitter_openapi_python_generated/models/timeline_message_prompt_rich_text_entity.py
 twitter_openapi_python_generated/models/timeline_message_prompt_rich_text_entity_ref.py
@@ -1894,6 +1905,7 @@ twitter_openapi_python_generated/models/timeline_show_alert_color_config.py
 twitter_openapi_python_generated/models/timeline_show_alert_icon_display_info.py
 twitter_openapi_python_generated/models/timeline_show_alert_rich_text.py
 twitter_openapi_python_generated/models/timeline_show_cover.py
+twitter_openapi_python_generated/models/timeline_smart_tag.py
 twitter_openapi_python_generated/models/timeline_terminate_timeline.py
 twitter_openapi_python_generated/models/timeline_timeline_cursor.py
 twitter_openapi_python_generated/models/timeline_timeline_item.py

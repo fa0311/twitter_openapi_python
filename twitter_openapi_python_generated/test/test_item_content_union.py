@@ -122,12 +122,41 @@ class TestItemContentUnion(unittest.TestCase):
                         text = '', ), 
                     body_text = '', 
                     content_type = '', 
+                    header_image = twitter_openapi_python_generated.models.timeline_message_prompt_image.TimelineMessagePromptImage(
+                        image_variants = [
+                            twitter_openapi_python_generated.models.timeline_message_prompt_image_variant.TimelineMessagePromptImageVariant(
+                                height = 56, 
+                                url = '', 
+                                width = 56, )
+                            ], ), 
+                    header_rich_text = twitter_openapi_python_generated.models.timeline_message_prompt_rich_text.TimelineMessagePromptRichText(
+                        entities = [
+                            twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity.TimelineMessagePromptRichTextEntity(
+                                from_index = 56, 
+                                ref = twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity_ref.TimelineMessagePromptRichTextEntityRef(
+                                    type = 'TimelineUrl', 
+                                    url = '', 
+                                    url_type = 'ExternalUrl', ), 
+                                to_index = 56, )
+                            ], 
+                        text = '', ), 
                     header_text = '', 
+                    optional_header_text = '', 
                     primary_button_action = twitter_openapi_python_generated.models.timeline_message_prompt_button.TimelineMessagePromptButton(
                         action = twitter_openapi_python_generated.models.timeline_message_prompt_button_action.TimelineMessagePromptButtonAction(
+                            client_event_info = twitter_openapi_python_generated.models.cta_client_event_info.CtaClientEventInfo(
+                                action = '', ), 
                             dismiss_on_click = True, 
+                            on_click_callbacks = [
+                                twitter_openapi_python_generated.models.callback.Callback(
+                                    endpoint = '', )
+                                ], 
                             url = '', ), 
                         text = '', ), ),
+                impression_callbacks = [
+                    twitter_openapi_python_generated.models.callback.Callback(
+                        endpoint = '', )
+                    ],
                 community_results = twitter_openapi_python_generated.models.community_result.CommunityResult(
                     result = null, ),
                 tombstone_display_type = '',
@@ -370,7 +399,14 @@ class TestItemContentUnion(unittest.TestCase):
                     media_key = twitter_openapi_python_generated.models.event_summary_media_key.EventSummaryMediaKey(
                         category = 56, 
                         id = '', ), ),
-                title = ''
+                title = '',
+                active = True,
+                rest_id = '',
+                supports_ohlc = True,
+                theme_override = '',
+                tradable_platforms = [
+                    None
+                    ]
             )
         else:
             return ItemContentUnion(
@@ -426,10 +462,35 @@ class TestItemContentUnion(unittest.TestCase):
                         text = '', ), 
                     body_text = '', 
                     content_type = '', 
+                    header_image = twitter_openapi_python_generated.models.timeline_message_prompt_image.TimelineMessagePromptImage(
+                        image_variants = [
+                            twitter_openapi_python_generated.models.timeline_message_prompt_image_variant.TimelineMessagePromptImageVariant(
+                                height = 56, 
+                                url = '', 
+                                width = 56, )
+                            ], ), 
+                    header_rich_text = twitter_openapi_python_generated.models.timeline_message_prompt_rich_text.TimelineMessagePromptRichText(
+                        entities = [
+                            twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity.TimelineMessagePromptRichTextEntity(
+                                from_index = 56, 
+                                ref = twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity_ref.TimelineMessagePromptRichTextEntityRef(
+                                    type = 'TimelineUrl', 
+                                    url = '', 
+                                    url_type = 'ExternalUrl', ), 
+                                to_index = 56, )
+                            ], 
+                        text = '', ), 
                     header_text = '', 
+                    optional_header_text = '', 
                     primary_button_action = twitter_openapi_python_generated.models.timeline_message_prompt_button.TimelineMessagePromptButton(
                         action = twitter_openapi_python_generated.models.timeline_message_prompt_button_action.TimelineMessagePromptButtonAction(
+                            client_event_info = twitter_openapi_python_generated.models.cta_client_event_info.CtaClientEventInfo(
+                                action = '', ), 
                             dismiss_on_click = True, 
+                            on_click_callbacks = [
+                                twitter_openapi_python_generated.models.callback.Callback(
+                                    endpoint = '', )
+                                ], 
                             url = '', ), 
                         text = '', ), ),
                 community_results = twitter_openapi_python_generated.models.community_result.CommunityResult(
@@ -623,6 +684,12 @@ class TestItemContentUnion(unittest.TestCase):
                         category = 56, 
                         id = '', ), ),
                 title = '',
+                active = True,
+                rest_id = '',
+                supports_ohlc = True,
+                tradable_platforms = [
+                    None
+                    ],
         )
         """
 

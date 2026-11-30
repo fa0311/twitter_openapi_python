@@ -8,7 +8,10 @@ Name | Type | Description | Notes
 **body_rich_text** | [**TimelineMessagePromptRichText**](TimelineMessagePromptRichText.md) |  | [optional] 
 **body_text** | **str** |  | [optional] 
 **content_type** | **str** |  | 
-**header_text** | **str** |  | 
+**header_image** | [**TimelineMessagePromptImage**](TimelineMessagePromptImage.md) |  | [optional] 
+**header_rich_text** | [**TimelineMessagePromptRichText**](TimelineMessagePromptRichText.md) |  | [optional] 
+**header_text** | **str** |  | [optional] 
+**optional_header_text** | **str** |  | [optional] 
 **primary_button_action** | [**TimelineMessagePromptButton**](TimelineMessagePromptButton.md) |  | [optional] 
 
 ## Example

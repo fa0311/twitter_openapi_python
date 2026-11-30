@@ -21,6 +21,7 @@ import json
 from pydantic import BaseModel, ConfigDict, Field, StrictStr
 from typing import Any, ClassVar, Dict, List, Optional
 from twitter_openapi_python_generated.models.timeline_message_prompt_button import TimelineMessagePromptButton
+from twitter_openapi_python_generated.models.timeline_message_prompt_image import TimelineMessagePromptImage
 from twitter_openapi_python_generated.models.timeline_message_prompt_rich_text import TimelineMessagePromptRichText
 from typing import Optional, Set
 from typing_extensions import Self
@@ -33,9 +34,12 @@ class TimelineMessagePromptContent(BaseModel):
     body_rich_text: Optional[TimelineMessagePromptRichText] = Field(default=None, alias="bodyRichText")
     body_text: Optional[StrictStr] = Field(default=None, alias="bodyText")
     content_type: StrictStr = Field(alias="contentType")
-    header_text: StrictStr = Field(alias="headerText")
+    header_image: Optional[TimelineMessagePromptImage] = Field(default=None, alias="headerImage")
+    header_rich_text: Optional[TimelineMessagePromptRichText] = Field(default=None, alias="headerRichText")
+    header_text: Optional[StrictStr] = Field(default=None, alias="headerText")
+    optional_header_text: Optional[StrictStr] = Field(default=None, alias="optionalHeaderText")
     primary_button_action: Optional[TimelineMessagePromptButton] = Field(default=None, alias="primaryButtonAction")
-    __properties: ClassVar[List[str]] = ["bodyRichText", "bodyText", "contentType", "headerText", "primaryButtonAction"]
+    __properties: ClassVar[List[str]] = ["bodyRichText", "bodyText", "contentType", "headerImage", "headerRichText", "headerText", "optionalHeaderText", "primaryButtonAction"]
 
     model_config = ConfigDict(
         validate_by_name=True,
@@ -79,6 +83,12 @@ class TimelineMessagePromptContent(BaseModel):
         # override the default output from pydantic by calling `to_dict()` of body_rich_text
         if self.body_rich_text:
             _dict['bodyRichText'] = self.body_rich_text.to_dict()
+        # override the default output from pydantic by calling `to_dict()` of header_image
+        if self.header_image:
+            _dict['headerImage'] = self.header_image.to_dict()
+        # override the default output from pydantic by calling `to_dict()` of header_rich_text
+        if self.header_rich_text:
+            _dict['headerRichText'] = self.header_rich_text.to_dict()
         # override the default output from pydantic by calling `to_dict()` of primary_button_action
         if self.primary_button_action:
             _dict['primaryButtonAction'] = self.primary_button_action.to_dict()
@@ -97,7 +107,10 @@ class TimelineMessagePromptContent(BaseModel):
             "bodyRichText": TimelineMessagePromptRichText.from_dict(obj["bodyRichText"]) if obj.get("bodyRichText") is not None else None,
             "bodyText": obj.get("bodyText"),
             "contentType": obj.get("contentType"),
+            "headerImage": TimelineMessagePromptImage.from_dict(obj["headerImage"]) if obj.get("headerImage") is not None else None,
+            "headerRichText": TimelineMessagePromptRichText.from_dict(obj["headerRichText"]) if obj.get("headerRichText") is not None else None,
             "headerText": obj.get("headerText"),
+            "optionalHeaderText": obj.get("optionalHeaderText"),
             "primaryButtonAction": TimelineMessagePromptButton.from_dict(obj["primaryButtonAction"]) if obj.get("primaryButtonAction") is not None else None
         })
         return _obj

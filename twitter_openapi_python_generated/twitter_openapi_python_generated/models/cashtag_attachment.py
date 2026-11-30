@@ -18,8 +18,9 @@ import pprint
 import re  # noqa: F401
 import json
 
-from pydantic import BaseModel, ConfigDict, StrictInt, StrictStr
+from pydantic import BaseModel, ConfigDict, Field, StrictInt, StrictStr, field_validator
 from typing import Any, ClassVar, Dict, List, Optional
+from typing_extensions import Annotated
 from typing import Optional, Set
 from typing_extensions import Self
 from pydantic_core import to_jsonable_python
@@ -28,9 +29,33 @@ class CashtagAttachment(BaseModel):
     """
     CashtagAttachment
     """ # noqa: E501
+    candle_size: Optional[StrictStr] = None
+    from_timestamp_ms: Optional[Annotated[str, Field(strict=True)]] = None
     rest_id: StrictStr
     size_variant: Optional[StrictInt] = None
-    __properties: ClassVar[List[str]] = ["rest_id", "size_variant"]
+    timeframe: Optional[StrictStr] = None
+    to_timestamp_ms: Optional[Annotated[str, Field(strict=True)]] = None
+    __properties: ClassVar[List[str]] = ["candle_size", "from_timestamp_ms", "rest_id", "size_variant", "timeframe", "to_timestamp_ms"]
+
+    @field_validator('from_timestamp_ms', mode="before")
+    def from_timestamp_ms_validate_regular_expression(cls, value):
+        """Validates the regular expression"""
+        if value is None:
+            return value
+
+        if isinstance(value, str) and not re.match(r"^[0-9]+$", value):
+            raise ValueError(r"must validate the regular expression /^[0-9]+$/")
+        return value
+
+    @field_validator('to_timestamp_ms', mode="before")
+    def to_timestamp_ms_validate_regular_expression(cls, value):
+        """Validates the regular expression"""
+        if value is None:
+            return value
+
+        if isinstance(value, str) and not re.match(r"^[0-9]+$", value):
+            raise ValueError(r"must validate the regular expression /^[0-9]+$/")
+        return value
 
     model_config = ConfigDict(
         validate_by_name=True,
@@ -83,8 +108,12 @@ class CashtagAttachment(BaseModel):
             return cls.model_validate(obj)
 
         _obj = cls.model_validate({
+            "candle_size": obj.get("candle_size"),
+            "from_timestamp_ms": obj.get("from_timestamp_ms"),
             "rest_id": obj.get("rest_id"),
-            "size_variant": obj.get("size_variant")
+            "size_variant": obj.get("size_variant"),
+            "timeframe": obj.get("timeframe"),
+            "to_timestamp_ms": obj.get("to_timestamp_ms")
         })
         return _obj
 

@@ -23,6 +23,7 @@ Name | Type | Description | Notes
 **user_results** | [**UserResults**](UserResults.md) |  | 
 **client_event_info** | [**ClientEventInfo**](ClientEventInfo.md) |  | 
 **content** | [**TimelineMessagePromptContent**](TimelineMessagePromptContent.md) |  | 
+**impression_callbacks** | [**List[Callback]**](Callback.md) |  | [optional] 
 **community_results** | [**CommunityResult**](CommunityResult.md) |  | 
 **tombstone_display_type** | **str** |  | [optional] 
 **tombstone_info** | [**TombstoneInfo**](TombstoneInfo.md) |  | [optional] 
@@ -54,6 +55,11 @@ Name | Type | Description | Notes
 **event_summary_url** | [**SocialContextLandingUrl**](SocialContextLandingUrl.md) |  | 
 **media** | [**EventSummaryMedia**](EventSummaryMedia.md) |  | 
 **title** | **str** |  | 
+**active** | **bool** |  | 
+**rest_id** | **str** |  | 
+**supports_ohlc** | **bool** |  | 
+**theme_override** | **str** |  | [optional] 
+**tradable_platforms** | **List[object]** |  | 
 
 ## Example
 

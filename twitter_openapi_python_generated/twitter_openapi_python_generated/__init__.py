@@ -15,7 +15,7 @@
 """  # noqa: E501
 
 
-__version__ = "0.1.8"
+__version__ = "0.1.9"
 
 # Define package exports
 __all__ = [
@@ -214,6 +214,7 @@ __all__ = [
     "ContentItemType",
     "ContentUnion",
     "ConversationControl",
+    "ConversationControlDetails",
     "ConversationDetails",
     "ConversationMetadata",
     "ConversationOwner",
@@ -532,6 +533,8 @@ __all__ = [
     "TimelineMessagePromptButton",
     "TimelineMessagePromptButtonAction",
     "TimelineMessagePromptContent",
+    "TimelineMessagePromptImage",
+    "TimelineMessagePromptImageVariant",
     "TimelineMessagePromptRichText",
     "TimelineMessagePromptRichTextEntity",
     "TimelineMessagePromptRichTextEntityRef",
@@ -550,6 +553,7 @@ __all__ = [
     "TimelineShowAlertIconDisplayInfo",
     "TimelineShowAlertRichText",
     "TimelineShowCover",
+    "TimelineSmartTag",
     "TimelineTerminateTimeline",
     "TimelineTimelineCursor",
     "TimelineTimelineItem",
@@ -907,6 +911,7 @@ from twitter_openapi_python_generated.models.content_entry_type import ContentEn
 from twitter_openapi_python_generated.models.content_item_type import ContentItemType as ContentItemType
 from twitter_openapi_python_generated.models.content_union import ContentUnion as ContentUnion
 from twitter_openapi_python_generated.models.conversation_control import ConversationControl as ConversationControl
+from twitter_openapi_python_generated.models.conversation_control_details import ConversationControlDetails as ConversationControlDetails
 from twitter_openapi_python_generated.models.conversation_details import ConversationDetails as ConversationDetails
 from twitter_openapi_python_generated.models.conversation_metadata import ConversationMetadata as ConversationMetadata
 from twitter_openapi_python_generated.models.conversation_owner import ConversationOwner as ConversationOwner
@@ -1225,6 +1230,8 @@ from twitter_openapi_python_generated.models.timeline_message_prompt import Time
 from twitter_openapi_python_generated.models.timeline_message_prompt_button import TimelineMessagePromptButton as TimelineMessagePromptButton
 from twitter_openapi_python_generated.models.timeline_message_prompt_button_action import TimelineMessagePromptButtonAction as TimelineMessagePromptButtonAction
 from twitter_openapi_python_generated.models.timeline_message_prompt_content import TimelineMessagePromptContent as TimelineMessagePromptContent
+from twitter_openapi_python_generated.models.timeline_message_prompt_image import TimelineMessagePromptImage as TimelineMessagePromptImage
+from twitter_openapi_python_generated.models.timeline_message_prompt_image_variant import TimelineMessagePromptImageVariant as TimelineMessagePromptImageVariant
 from twitter_openapi_python_generated.models.timeline_message_prompt_rich_text import TimelineMessagePromptRichText as TimelineMessagePromptRichText
 from twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity import TimelineMessagePromptRichTextEntity as TimelineMessagePromptRichTextEntity
 from twitter_openapi_python_generated.models.timeline_message_prompt_rich_text_entity_ref import TimelineMessagePromptRichTextEntityRef as TimelineMessagePromptRichTextEntityRef
@@ -1243,6 +1250,7 @@ from twitter_openapi_python_generated.models.timeline_show_alert_color_config im
 from twitter_openapi_python_generated.models.timeline_show_alert_icon_display_info import TimelineShowAlertIconDisplayInfo as TimelineShowAlertIconDisplayInfo
 from twitter_openapi_python_generated.models.timeline_show_alert_rich_text import TimelineShowAlertRichText as TimelineShowAlertRichText
 from twitter_openapi_python_generated.models.timeline_show_cover import TimelineShowCover as TimelineShowCover
+from twitter_openapi_python_generated.models.timeline_smart_tag import TimelineSmartTag as TimelineSmartTag
 from twitter_openapi_python_generated.models.timeline_terminate_timeline import TimelineTerminateTimeline as TimelineTerminateTimeline
 from twitter_openapi_python_generated.models.timeline_timeline_cursor import TimelineTimelineCursor as TimelineTimelineCursor
 from twitter_openapi_python_generated.models.timeline_timeline_item import TimelineTimelineItem as TimelineTimelineItem

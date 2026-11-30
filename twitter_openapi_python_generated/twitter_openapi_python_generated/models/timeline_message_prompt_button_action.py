@@ -19,7 +19,9 @@ import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictStr
-from typing import Any, ClassVar, Dict, List
+from typing import Any, ClassVar, Dict, List, Optional
+from twitter_openapi_python_generated.models.callback import Callback
+from twitter_openapi_python_generated.models.cta_client_event_info import CtaClientEventInfo
 from typing import Optional, Set
 from typing_extensions import Self
 from pydantic_core import to_jsonable_python
@@ -28,9 +30,11 @@ class TimelineMessagePromptButtonAction(BaseModel):
     """
     TimelineMessagePromptButtonAction
     """ # noqa: E501
+    client_event_info: Optional[CtaClientEventInfo] = Field(default=None, alias="clientEventInfo")
     dismiss_on_click: StrictBool = Field(alias="dismissOnClick")
+    on_click_callbacks: Optional[List[Callback]] = Field(default=None, alias="onClickCallbacks")
     url: StrictStr
-    __properties: ClassVar[List[str]] = ["dismissOnClick", "url"]
+    __properties: ClassVar[List[str]] = ["clientEventInfo", "dismissOnClick", "onClickCallbacks", "url"]
 
     model_config = ConfigDict(
         validate_by_name=True,
@@ -71,6 +75,15 @@ class TimelineMessagePromptButtonAction(BaseModel):
             exclude=excluded_fields,
             exclude_none=True,
         )
+        # override the default output from pydantic by calling `to_dict()` of client_event_info
+        if self.client_event_info:
+            _dict['clientEventInfo'] = self.client_event_info.to_dict()
+        # override the default output from pydantic by calling `to_dict()` of each item in on_click_callbacks (list)
+        _items = []
+        if self.on_click_callbacks:
+            for _item_on_click_callbacks in self.on_click_callbacks:
+                _items.append(_item_on_click_callbacks.to_dict() if _item_on_click_callbacks is not None else None)
+            _dict['onClickCallbacks'] = _items
         return _dict
 
     @classmethod
@@ -83,7 +96,9 @@ class TimelineMessagePromptButtonAction(BaseModel):
             return cls.model_validate(obj)
 
         _obj = cls.model_validate({
+            "clientEventInfo": CtaClientEventInfo.from_dict(obj["clientEventInfo"]) if obj.get("clientEventInfo") is not None else None,
             "dismissOnClick": obj.get("dismissOnClick"),
+            "onClickCallbacks": [Callback.from_dict(_item) for _item in obj["onClickCallbacks"]] if obj.get("onClickCallbacks") is not None else None,
             "url": obj.get("url")
         })
         return _obj

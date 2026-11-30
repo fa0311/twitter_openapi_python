@@ -36,8 +36,12 @@ class TestCashtagAttachment(unittest.TestCase):
         model = CashtagAttachment()
         if include_optional:
             return CashtagAttachment(
+                candle_size = '',
+                from_timestamp_ms = '4',
                 rest_id = '',
-                size_variant = 56
+                size_variant = 56,
+                timeframe = '',
+                to_timestamp_ms = '4'
             )
         else:
             return CashtagAttachment(

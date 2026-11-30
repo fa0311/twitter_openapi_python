@@ -254,8 +254,12 @@ class TestAnalysisResults(unittest.TestCase):
                         rest_id = '', ), 
                     cashtag_attachments = [
                         twitter_openapi_python_generated.models.cashtag_attachment.CashtagAttachment(
+                            candle_size = '', 
+                            from_timestamp_ms = '4', 
                             rest_id = '', 
-                            size_variant = 56, )
+                            size_variant = 56, 
+                            timeframe = '', 
+                            to_timestamp_ms = '4', )
                         ], 
                     community_relationship = twitter_openapi_python_generated.models.community_relationship.CommunityRelationship(
                         actions = twitter_openapi_python_generated.models.community_actions.CommunityActions(
@@ -284,6 +288,8 @@ class TestAnalysisResults(unittest.TestCase):
                             ai_generated_detection_source = 'C2paClient', 
                             can_edit = True, 
                             has_ai_generated_media = True, ), ), 
+                    conversation_control_details = twitter_openapi_python_generated.models.conversation_control_details.ConversationControlDetails(
+                        mode = '', ), 
                     core = twitter_openapi_python_generated.models.user_result_core.UserResultCore(
                         user_results = twitter_openapi_python_generated.models.user_results.UserResults(
                             result = null, ), ), 
@@ -531,8 +537,12 @@ class TestAnalysisResults(unittest.TestCase):
                                             rest_id = '', ), 
                                         cashtag_attachments = [
                                             twitter_openapi_python_generated.models.cashtag_attachment.CashtagAttachment(
+                                                candle_size = '', 
+                                                from_timestamp_ms = '4', 
                                                 rest_id = '', 
-                                                size_variant = 56, )
+                                                size_variant = 56, 
+                                                timeframe = '', 
+                                                to_timestamp_ms = '4', )
                                             ], 
                                         community_relationship = twitter_openapi_python_generated.models.community_relationship.CommunityRelationship(
                                             actions = twitter_openapi_python_generated.models.community_actions.CommunityActions(
@@ -561,6 +571,8 @@ class TestAnalysisResults(unittest.TestCase):
                                                 ai_generated_detection_source = 'C2paClient', 
                                                 can_edit = True, 
                                                 has_ai_generated_media = True, ), ), 
+                                        conversation_control_details = twitter_openapi_python_generated.models.conversation_control_details.ConversationControlDetails(
+                                            mode = '', ), 
                                         core = twitter_openapi_python_generated.models.user_result_core.UserResultCore(
                                             user_results = twitter_openapi_python_generated.models.user_results.UserResults(), ), 
                                         edit_control = twitter_openapi_python_generated.models.tweet_edit_control.TweetEditControl(
@@ -2202,8 +2214,12 @@ class TestAnalysisResults(unittest.TestCase):
                         rest_id = '', ), 
                     cashtag_attachments = [
                         twitter_openapi_python_generated.models.cashtag_attachment.CashtagAttachment(
+                            candle_size = '', 
+                            from_timestamp_ms = '4', 
                             rest_id = '', 
-                            size_variant = 56, )
+                            size_variant = 56, 
+                            timeframe = '', 
+                            to_timestamp_ms = '4', )
                         ], 
                     community_relationship = twitter_openapi_python_generated.models.community_relationship.CommunityRelationship(
                         actions = twitter_openapi_python_generated.models.community_actions.CommunityActions(
@@ -2232,6 +2248,8 @@ class TestAnalysisResults(unittest.TestCase):
                             ai_generated_detection_source = 'C2paClient', 
                             can_edit = True, 
                             has_ai_generated_media = True, ), ), 
+                    conversation_control_details = twitter_openapi_python_generated.models.conversation_control_details.ConversationControlDetails(
+                        mode = '', ), 
                     core = twitter_openapi_python_generated.models.user_result_core.UserResultCore(
                         user_results = twitter_openapi_python_generated.models.user_results.UserResults(
                             result = null, ), ), 
@@ -2479,8 +2497,12 @@ class TestAnalysisResults(unittest.TestCase):
                                             rest_id = '', ), 
                                         cashtag_attachments = [
                                             twitter_openapi_python_generated.models.cashtag_attachment.CashtagAttachment(
+                                                candle_size = '', 
+                                                from_timestamp_ms = '4', 
                                                 rest_id = '', 
-                                                size_variant = 56, )
+                                                size_variant = 56, 
+                                                timeframe = '', 
+                                                to_timestamp_ms = '4', )
                                             ], 
                                         community_relationship = twitter_openapi_python_generated.models.community_relationship.CommunityRelationship(
                                             actions = twitter_openapi_python_generated.models.community_actions.CommunityActions(
@@ -2509,6 +2531,8 @@ class TestAnalysisResults(unittest.TestCase):
                                                 ai_generated_detection_source = 'C2paClient', 
                                                 can_edit = True, 
                                                 has_ai_generated_media = True, ), ), 
+                                        conversation_control_details = twitter_openapi_python_generated.models.conversation_control_details.ConversationControlDetails(
+                                            mode = '', ), 
                                         core = twitter_openapi_python_generated.models.user_result_core.UserResultCore(
                                             user_results = twitter_openapi_python_generated.models.user_results.UserResults(), ), 
                                         edit_control = twitter_openapi_python_generated.models.tweet_edit_control.TweetEditControl(

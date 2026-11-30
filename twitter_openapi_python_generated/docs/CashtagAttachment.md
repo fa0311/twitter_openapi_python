@@ -5,8 +5,12 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**candle_size** | **str** |  | [optional] 
+**from_timestamp_ms** | **str** |  | [optional] 
 **rest_id** | **str** |  | 
 **size_variant** | **int** |  | [optional] 
+**timeframe** | **str** |  | [optional] 
+**to_timestamp_ms** | **str** |  | [optional] 
 
 ## Example
 

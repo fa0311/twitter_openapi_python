@@ -19,7 +19,8 @@ import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field
-from typing import Any, ClassVar, Dict, List
+from typing import Any, ClassVar, Dict, List, Optional
+from twitter_openapi_python_generated.models.callback import Callback
 from twitter_openapi_python_generated.models.content_item_type import ContentItemType
 from twitter_openapi_python_generated.models.timeline_message_prompt_content import TimelineMessagePromptContent
 from twitter_openapi_python_generated.models.type_name import TypeName
@@ -33,8 +34,9 @@ class TimelineMessagePrompt(BaseModel):
     """ # noqa: E501
     typename: TypeName = Field(alias="__typename")
     content: TimelineMessagePromptContent
+    impression_callbacks: Optional[List[Callback]] = Field(default=None, alias="impressionCallbacks")
     item_type: ContentItemType = Field(alias="itemType")
-    __properties: ClassVar[List[str]] = ["__typename", "content", "itemType"]
+    __properties: ClassVar[List[str]] = ["__typename", "content", "impressionCallbacks", "itemType"]
 
     model_config = ConfigDict(
         validate_by_name=True,
@@ -78,6 +80,12 @@ class TimelineMessagePrompt(BaseModel):
         # override the default output from pydantic by calling `to_dict()` of content
         if self.content:
             _dict['content'] = self.content.to_dict()
+        # override the default output from pydantic by calling `to_dict()` of each item in impression_callbacks (list)
+        _items = []
+        if self.impression_callbacks:
+            for _item_impression_callbacks in self.impression_callbacks:
+                _items.append(_item_impression_callbacks.to_dict() if _item_impression_callbacks is not None else None)
+            _dict['impressionCallbacks'] = _items
         return _dict
 
     @classmethod
@@ -92,6 +100,7 @@ class TimelineMessagePrompt(BaseModel):
         _obj = cls.model_validate({
             "__typename": obj.get("__typename"),
             "content": TimelineMessagePromptContent.from_dict(obj["content"]) if obj.get("content") is not None else None,
+            "impressionCallbacks": [Callback.from_dict(_item) for _item in obj["impressionCallbacks"]] if obj.get("impressionCallbacks") is not None else None,
             "itemType": obj.get("itemType")
         })
         return _obj

@@ -37,14 +37,26 @@ class TestTimelineMessagePromptButton(unittest.TestCase):
         if include_optional:
             return TimelineMessagePromptButton(
                 action = twitter_openapi_python_generated.models.timeline_message_prompt_button_action.TimelineMessagePromptButtonAction(
+                    client_event_info = twitter_openapi_python_generated.models.cta_client_event_info.CtaClientEventInfo(
+                        action = '', ), 
                     dismiss_on_click = True, 
+                    on_click_callbacks = [
+                        twitter_openapi_python_generated.models.callback.Callback(
+                            endpoint = '', )
+                        ], 
                     url = '', ),
                 text = ''
             )
         else:
             return TimelineMessagePromptButton(
                 action = twitter_openapi_python_generated.models.timeline_message_prompt_button_action.TimelineMessagePromptButtonAction(
+                    client_event_info = twitter_openapi_python_generated.models.cta_client_event_info.CtaClientEventInfo(
+                        action = '', ), 
                     dismiss_on_click = True, 
+                    on_click_callbacks = [
+                        twitter_openapi_python_generated.models.callback.Callback(
+                            endpoint = '', )
+                        ], 
                     url = '', ),
                 text = '',
         )
