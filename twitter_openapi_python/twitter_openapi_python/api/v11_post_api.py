@@ -1,9 +1,11 @@
 from typing import Any, Callable, Optional, TypeVar
 
 import twitter_openapi_python_generated as twitter
+from x_client_transaction import ClientTransaction
 
 from twitter_openapi_python.models import TwitterApiUtilsResponse
 from twitter_openapi_python.utils import build_response, get_legacy_kwargs
+from twitter_openapi_python.utils.api import get_headers
 
 T = TypeVar("T")
 ApiFnType = Callable[..., twitter.ApiResponse[T]]
@@ -13,10 +15,12 @@ ParamType = dict[str, Any]
 class V11PostApiUtils:
     api: twitter.V11PostApi
     flag: ParamType
+    ct: Optional[ClientTransaction]
 
-    def __init__(self, api: twitter.V11PostApi, flag: ParamType):
+    def __init__(self, api: twitter.V11PostApi, flag: ParamType, ct: Optional[ClientTransaction]):
         self.api = api
         self.flag = flag
+        self.ct = ct
 
     def request(
         self,
@@ -25,6 +29,7 @@ class V11PostApiUtils:
         param: ParamType,
     ) -> TwitterApiUtilsResponse[T]:
         args = get_legacy_kwargs(flag=self.flag[key], additional=param)
+        args["_headers"] = get_headers({"@method": "POST", "@path": f"/i/api/1.1/{key}"}, self.ct)
         res = apiFn(**args)
         return build_response(response=res, data=res.data)
 
