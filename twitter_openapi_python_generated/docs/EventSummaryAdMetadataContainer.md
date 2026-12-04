@@ -5,8 +5,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**allow_spine_clicks** | **bool** |  | [optional] 
 **is_quick_promote** | **bool** |  | 
 **render_sales_cta_website_card** | **bool** |  | 
+**show_overlay_on_first_card** | **bool** |  | [optional] 
 
 ## Example
 

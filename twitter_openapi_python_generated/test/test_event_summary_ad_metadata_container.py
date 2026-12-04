@@ -36,8 +36,10 @@ class TestEventSummaryAdMetadataContainer(unittest.TestCase):
         model = EventSummaryAdMetadataContainer()
         if include_optional:
             return EventSummaryAdMetadataContainer(
+                allow_spine_clicks = True,
                 is_quick_promote = True,
-                render_sales_cta_website_card = True
+                render_sales_cta_website_card = True,
+                show_overlay_on_first_card = True
             )
         else:
             return EventSummaryAdMetadataContainer(
