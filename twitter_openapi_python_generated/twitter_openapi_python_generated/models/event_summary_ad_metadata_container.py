@@ -19,7 +19,7 @@ import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictBool
-from typing import Any, ClassVar, Dict, List
+from typing import Any, ClassVar, Dict, List, Optional
 from typing import Optional, Set
 from typing_extensions import Self
 from pydantic_core import to_jsonable_python
@@ -28,9 +28,11 @@ class EventSummaryAdMetadataContainer(BaseModel):
     """
     EventSummaryAdMetadataContainer
     """ # noqa: E501
+    allow_spine_clicks: Optional[StrictBool] = Field(default=None, alias="allowSpineClicks")
     is_quick_promote: StrictBool = Field(alias="isQuickPromote")
     render_sales_cta_website_card: StrictBool = Field(alias="renderSalesCtaWebsiteCard")
-    __properties: ClassVar[List[str]] = ["isQuickPromote", "renderSalesCtaWebsiteCard"]
+    show_overlay_on_first_card: Optional[StrictBool] = Field(default=None, alias="showOverlayOnFirstCard")
+    __properties: ClassVar[List[str]] = ["allowSpineClicks", "isQuickPromote", "renderSalesCtaWebsiteCard", "showOverlayOnFirstCard"]
 
     model_config = ConfigDict(
         validate_by_name=True,
@@ -83,8 +85,10 @@ class EventSummaryAdMetadataContainer(BaseModel):
             return cls.model_validate(obj)
 
         _obj = cls.model_validate({
+            "allowSpineClicks": obj.get("allowSpineClicks"),
             "isQuickPromote": obj.get("isQuickPromote"),
-            "renderSalesCtaWebsiteCard": obj.get("renderSalesCtaWebsiteCard")
+            "renderSalesCtaWebsiteCard": obj.get("renderSalesCtaWebsiteCard"),
+            "showOverlayOnFirstCard": obj.get("showOverlayOnFirstCard")
         })
         return _obj
 

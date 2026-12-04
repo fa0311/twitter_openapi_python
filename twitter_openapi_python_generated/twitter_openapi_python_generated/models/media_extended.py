@@ -21,7 +21,6 @@ import json
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, StrictStr, field_validator
 from typing import Any, ClassVar, Dict, List, Optional
 from typing_extensions import Annotated
-from uuid import UUID
 from twitter_openapi_python_generated.models.additional_media_info import AdditionalMediaInfo
 from twitter_openapi_python_generated.models.allow_download_status import AllowDownloadStatus
 from twitter_openapi_python_generated.models.ext_media_availability import ExtMediaAvailability
@@ -47,7 +46,7 @@ class MediaExtended(BaseModel):
     ext_alt_text: Optional[StrictStr] = None
     ext_media_availability: Optional[ExtMediaAvailability] = None
     features: Optional[Dict[str, Any]] = None
-    grok_post_id: Optional[UUID] = None
+    grok_post_id: Optional[Annotated[str, Field(strict=True)]] = None
     id_str: Annotated[str, Field(strict=True)]
     indices: List[StrictInt]
     media_stats: Optional[MediaStats] = Field(default=None, alias="mediaStats")
@@ -64,6 +63,16 @@ class MediaExtended(BaseModel):
     url: StrictStr
     video_info: Optional[MediaVideoInfo] = None
     __properties: ClassVar[List[str]] = ["additional_media_info", "allow_download_status", "display_url", "expanded_url", "ext_alt_text", "ext_media_availability", "features", "grok_post_id", "id_str", "indices", "mediaStats", "media_key", "media_results", "media_url_https", "original_info", "sensitive_media_warning", "sizes", "source_status_id_str", "source_user_id_str", "source_user_results", "type", "url", "video_info"]
+
+    @field_validator('grok_post_id', mode="before")
+    def grok_post_id_validate_regular_expression(cls, value):
+        """Validates the regular expression"""
+        if value is None:
+            return value
+
+        if isinstance(value, str) and not re.match(r"^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})?$", value):
+            raise ValueError(r"must validate the regular expression /^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})?$/")
+        return value
 
     @field_validator('id_str', mode="before")
     def id_str_validate_regular_expression(cls, value):
