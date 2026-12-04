@@ -66,10 +66,10 @@ class TwitterOpenapiPythonClient:
         return V11GetApiUtils(twitter.V11GetApi(self.api), self.placeholder)
 
     def get_v11_post_api(self) -> V11PostApiUtils:
-        return V11PostApiUtils(twitter.V11PostApi(self.api), self.placeholder)
+        return V11PostApiUtils(twitter.V11PostApi(self.api), self.placeholder, self.ct)
 
     def get_v20_post_api(self) -> V20PostApiUtils:
-        return V20PostApiUtils(twitter.V20PostApi(self.api), self.placeholder)
+        return V20PostApiUtils(twitter.V20PostApi(self.api), self.placeholder, self.ct)
 
 
 class TwitterOpenapiPython:
