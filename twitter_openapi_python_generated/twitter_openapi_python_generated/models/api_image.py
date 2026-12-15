@@ -19,7 +19,7 @@ import re  # noqa: F401
 import json
 
 from pydantic import BaseModel, ConfigDict, Field, StrictInt, StrictStr
-from typing import Any, ClassVar, Dict, List
+from typing import Any, ClassVar, Dict, List, Optional
 from twitter_openapi_python_generated.models.media_color_info import MediaColorInfo
 from twitter_openapi_python_generated.models.media_salient_rect import MediaSalientRect
 from twitter_openapi_python_generated.models.type_name import TypeName
@@ -36,7 +36,7 @@ class ApiImage(BaseModel):
     original_img_height: StrictInt
     original_img_url: StrictStr
     original_img_width: StrictInt
-    salient_rect: MediaSalientRect
+    salient_rect: Optional[MediaSalientRect] = None
     __properties: ClassVar[List[str]] = ["__typename", "color_info", "original_img_height", "original_img_url", "original_img_width", "salient_rect"]
 
     model_config = ConfigDict(
