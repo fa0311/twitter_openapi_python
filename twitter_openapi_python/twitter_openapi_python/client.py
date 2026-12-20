@@ -73,7 +73,7 @@ class TwitterOpenapiPythonClient:
 
 
 class TwitterOpenapiPython:
-    hash: str = "54afd4c6a72af0ab137cfc2027206b9d267a044e"
+    hash: str = "0325e002abe1db40164c20e2baab1cd20f147100"
     placeholder_url = "https://raw.githubusercontent.com/fa0311/twitter-openapi/{hash}/src/config/placeholder.json"
     header = "https://raw.githubusercontent.com/fa0311/latest-user-agent/refs/heads/main/header.json"
     access_token: str = (
