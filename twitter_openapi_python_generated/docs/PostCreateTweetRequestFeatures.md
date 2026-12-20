@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 **longform_notetweets_consumption_enabled** | **bool** |  | [default to True]
 **longform_notetweets_inline_media_enabled** | **bool** |  | [default to False]
 **longform_notetweets_rich_text_read_enabled** | **bool** |  | [default to True]
-**post_ctas_fetch_enabled** | **bool** |  | [default to False]
+**post_ctas_fetch_enabled** | **bool** |  | [default to True]
 **premium_content_api_read_enabled** | **bool** |  | [default to False]
 **profile_label_improvements_pcf_label_in_post_enabled** | **bool** |  | [default to True]
 **responsive_web_edit_tweet_api_enabled** | **bool** |  | [default to True]
@@ -30,6 +30,7 @@ Name | Type | Description | Notes
 **responsive_web_grok_share_attachment_enabled** | **bool** |  | [default to True]
 **responsive_web_grok_show_grok_translated_post** | **bool** |  | [default to True]
 **responsive_web_jetfuel_frame** | **bool** |  | [default to True]
+**responsive_web_made_on_x_label_enabled** | **bool** |  | [default to False]
 **responsive_web_nested_quote_preview_enabled** | **bool** |  | [default to True]
 **responsive_web_profile_redirect_enabled** | **bool** |  | [default to True]
 **responsive_web_twitter_article_tweet_consumption_enabled** | **bool** |  | [default to True]
@@ -42,6 +43,7 @@ Name | Type | Description | Notes
 **tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled** | **bool** |  | [default to True]
 **verified_phone_label_enabled** | **bool** |  | [default to False]
 **view_counts_everywhere_api_enabled** | **bool** |  | [default to True]
+**x_elections_post_context_enabled** | **bool** |  | [default to True]
 
 ## Example
 

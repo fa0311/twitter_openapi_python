@@ -45,7 +45,7 @@ class Broadcast(BaseModel):
     image_url_small: StrictStr
     is_high_latency: StrictBool
     media_key: StrictStr
-    periscope_user: BroadcastPeriscopeUser
+    periscope_user: Optional[BroadcastPeriscopeUser] = None
     ping_time: StrictInt
     pre_live_slate_url: Optional[StrictStr] = None
     private_chat: StrictBool

@@ -18,7 +18,7 @@ Name | Type | Description | Notes
 **image_url_small** | **str** |  | 
 **is_high_latency** | **bool** |  | 
 **media_key** | **str** |  | 
-**periscope_user** | [**BroadcastPeriscopeUser**](BroadcastPeriscopeUser.md) |  | 
+**periscope_user** | [**BroadcastPeriscopeUser**](BroadcastPeriscopeUser.md) |  | [optional] 
 **ping_time** | **int** |  | 
 **pre_live_slate_url** | **str** |  | [optional] 
 **private_chat** | **bool** |  | 

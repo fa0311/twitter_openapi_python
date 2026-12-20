@@ -7,7 +7,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **category** | **str** |  | 
 **created_at_ms** | **int** |  | 
-**hook** | **str** |  | 
+**hook** | **str** |  | [optional] 
 **name** | **str** |  | 
 
 ## Example

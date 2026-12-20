@@ -87,11 +87,6 @@ class TestBroadcast(unittest.TestCase):
                 image_url_small = '',
                 is_high_latency = True,
                 media_key = '',
-                periscope_user = twitter_openapi_python_generated.models.broadcast_periscope_user.BroadcastPeriscopeUser(
-                    display_name = '', 
-                    profile_image_url = '', 
-                    rest_id = '', 
-                    username = '', ),
                 ping_time = 56,
                 private_chat = True,
                 source = '',

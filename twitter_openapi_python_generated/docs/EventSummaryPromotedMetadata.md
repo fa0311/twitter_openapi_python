@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ad_metadata_container** | [**EventSummaryAdMetadataContainer**](EventSummaryAdMetadataContainer.md) |  | 
+**ad_metadata_container** | [**EventSummaryAdMetadataContainer**](EventSummaryAdMetadataContainer.md) |  | [optional] 
 **advertiser_results** | [**UserResults**](UserResults.md) |  | 
 **disclosure_type** | **str** |  | 
 **impression_id** | **str** |  | 
