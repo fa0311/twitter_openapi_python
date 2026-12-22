@@ -67,6 +67,8 @@ class TestTweetPreviewDisplayTweet(unittest.TestCase):
                 favorite_count = 56,
                 quote_count = 56,
                 reply_count = 56,
+                reply_to_results = twitter_openapi_python_generated.models.tweet_preview_display_tweet_reply_to.TweetPreviewDisplayTweetReplyTo(
+                    rest_id = '4', ),
                 rest_id = '4',
                 retweet_count = 56,
                 text = '',

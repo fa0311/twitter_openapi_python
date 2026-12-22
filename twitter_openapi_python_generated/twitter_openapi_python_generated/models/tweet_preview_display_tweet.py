@@ -22,6 +22,7 @@ from pydantic import BaseModel, ConfigDict, Field, StrictInt, StrictStr, field_v
 from typing import Any, ClassVar, Dict, List, Optional
 from typing_extensions import Annotated
 from twitter_openapi_python_generated.models.article_preview import ArticlePreview
+from twitter_openapi_python_generated.models.tweet_preview_display_tweet_reply_to import TweetPreviewDisplayTweetReplyTo
 from twitter_openapi_python_generated.models.tweet_preview_display_tweet_view_count import TweetPreviewDisplayTweetViewCount
 from twitter_openapi_python_generated.models.user_result_core import UserResultCore
 from typing import Optional, Set
@@ -40,11 +41,12 @@ class TweetPreviewDisplayTweet(BaseModel):
     favorite_count: StrictInt
     quote_count: StrictInt
     reply_count: StrictInt
+    reply_to_results: Optional[TweetPreviewDisplayTweetReplyTo] = None
     rest_id: Annotated[str, Field(strict=True)]
     retweet_count: StrictInt
     text: StrictStr
     view_count: TweetPreviewDisplayTweetViewCount
-    __properties: ClassVar[List[str]] = ["article_preview", "bookmark_count", "core", "created_at", "entities", "favorite_count", "quote_count", "reply_count", "rest_id", "retweet_count", "text", "view_count"]
+    __properties: ClassVar[List[str]] = ["article_preview", "bookmark_count", "core", "created_at", "entities", "favorite_count", "quote_count", "reply_count", "reply_to_results", "rest_id", "retweet_count", "text", "view_count"]
 
     @field_validator('created_at', mode="before")
     def created_at_validate_regular_expression(cls, value):
@@ -105,6 +107,9 @@ class TweetPreviewDisplayTweet(BaseModel):
         # override the default output from pydantic by calling `to_dict()` of core
         if self.core:
             _dict['core'] = self.core.to_dict()
+        # override the default output from pydantic by calling `to_dict()` of reply_to_results
+        if self.reply_to_results:
+            _dict['reply_to_results'] = self.reply_to_results.to_dict()
         # override the default output from pydantic by calling `to_dict()` of view_count
         if self.view_count:
             _dict['view_count'] = self.view_count.to_dict()
@@ -128,6 +133,7 @@ class TweetPreviewDisplayTweet(BaseModel):
             "favorite_count": obj.get("favorite_count"),
             "quote_count": obj.get("quote_count"),
             "reply_count": obj.get("reply_count"),
+            "reply_to_results": TweetPreviewDisplayTweetReplyTo.from_dict(obj["reply_to_results"]) if obj.get("reply_to_results") is not None else None,
             "rest_id": obj.get("rest_id"),
             "retweet_count": obj.get("retweet_count"),
             "text": obj.get("text"),

@@ -898,6 +898,7 @@ Class | Method | HTTP request | Description
  - [TweetPreviewDisplayCta](docs/TweetPreviewDisplayCta.md)
  - [TweetPreviewDisplayCtaUrl](docs/TweetPreviewDisplayCtaUrl.md)
  - [TweetPreviewDisplayTweet](docs/TweetPreviewDisplayTweet.md)
+ - [TweetPreviewDisplayTweetReplyTo](docs/TweetPreviewDisplayTweetReplyTo.md)
  - [TweetPreviewDisplayTweetViewCount](docs/TweetPreviewDisplayTweetViewCount.md)
  - [TweetPreviousCounts](docs/TweetPreviousCounts.md)
  - [TweetResultByRestIdData](docs/TweetResultByRestIdData.md)

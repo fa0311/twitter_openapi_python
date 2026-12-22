@@ -611,6 +611,7 @@ __all__ = [
     "TweetPreviewDisplayCta",
     "TweetPreviewDisplayCtaUrl",
     "TweetPreviewDisplayTweet",
+    "TweetPreviewDisplayTweetReplyTo",
     "TweetPreviewDisplayTweetViewCount",
     "TweetPreviousCounts",
     "TweetResultByRestIdData",
@@ -1308,6 +1309,7 @@ from twitter_openapi_python_generated.models.tweet_preview_display import TweetP
 from twitter_openapi_python_generated.models.tweet_preview_display_cta import TweetPreviewDisplayCta as TweetPreviewDisplayCta
 from twitter_openapi_python_generated.models.tweet_preview_display_cta_url import TweetPreviewDisplayCtaUrl as TweetPreviewDisplayCtaUrl
 from twitter_openapi_python_generated.models.tweet_preview_display_tweet import TweetPreviewDisplayTweet as TweetPreviewDisplayTweet
+from twitter_openapi_python_generated.models.tweet_preview_display_tweet_reply_to import TweetPreviewDisplayTweetReplyTo as TweetPreviewDisplayTweetReplyTo
 from twitter_openapi_python_generated.models.tweet_preview_display_tweet_view_count import TweetPreviewDisplayTweetViewCount as TweetPreviewDisplayTweetViewCount
 from twitter_openapi_python_generated.models.tweet_previous_counts import TweetPreviousCounts as TweetPreviousCounts
 from twitter_openapi_python_generated.models.tweet_result_by_rest_id_data import TweetResultByRestIdData as TweetResultByRestIdData
