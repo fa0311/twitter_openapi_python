@@ -33,12 +33,13 @@ class FeedbackAction(BaseModel):
     client_event_info: Optional[FeedbackClientEventInfo] = Field(default=None, alias="clientEventInfo")
     confirmation: StrictStr
     confirmation_display_type: Optional[StrictStr] = Field(default=None, alias="confirmationDisplayType")
+    encoded_feedback_request: Optional[StrictStr] = Field(default=None, alias="encodedFeedbackRequest")
     feedback_type: StrictStr = Field(alias="feedbackType")
     feedback_url: Optional[StrictStr] = Field(default=None, alias="feedbackUrl")
     has_undo_action: StrictBool = Field(alias="hasUndoAction")
     icon: Optional[StrictStr] = None
     prompt: StrictStr
-    __properties: ClassVar[List[str]] = ["childKeys", "clientEventInfo", "confirmation", "confirmationDisplayType", "feedbackType", "feedbackUrl", "hasUndoAction", "icon", "prompt"]
+    __properties: ClassVar[List[str]] = ["childKeys", "clientEventInfo", "confirmation", "confirmationDisplayType", "encodedFeedbackRequest", "feedbackType", "feedbackUrl", "hasUndoAction", "icon", "prompt"]
 
     model_config = ConfigDict(
         validate_by_name=True,
@@ -98,6 +99,7 @@ class FeedbackAction(BaseModel):
             "clientEventInfo": FeedbackClientEventInfo.from_dict(obj["clientEventInfo"]) if obj.get("clientEventInfo") is not None else None,
             "confirmation": obj.get("confirmation"),
             "confirmationDisplayType": obj.get("confirmationDisplayType"),
+            "encodedFeedbackRequest": obj.get("encodedFeedbackRequest"),
             "feedbackType": obj.get("feedbackType"),
             "feedbackUrl": obj.get("feedbackUrl"),
             "hasUndoAction": obj.get("hasUndoAction"),

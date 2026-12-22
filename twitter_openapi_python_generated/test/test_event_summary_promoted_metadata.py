@@ -54,11 +54,6 @@ class TestEventSummaryPromotedMetadata(unittest.TestCase):
             )
         else:
             return EventSummaryPromotedMetadata(
-                ad_metadata_container = twitter_openapi_python_generated.models.event_summary_ad_metadata_container.EventSummaryAdMetadataContainer(
-                    allow_spine_clicks = True, 
-                    is_quick_promote = True, 
-                    render_sales_cta_website_card = True, 
-                    show_overlay_on_first_card = True, ),
                 advertiser_results = twitter_openapi_python_generated.models.user_results.UserResults(
                     result = null, ),
                 disclosure_type = '',

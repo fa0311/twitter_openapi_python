@@ -9,6 +9,7 @@ Name | Type | Description | Notes
 **client_event_info** | [**FeedbackClientEventInfo**](FeedbackClientEventInfo.md) |  | [optional] 
 **confirmation** | **str** |  | 
 **confirmation_display_type** | **str** |  | [optional] 
+**encoded_feedback_request** | **str** |  | [optional] 
 **feedback_type** | **str** |  | 
 **feedback_url** | **str** |  | [optional] 
 **has_undo_action** | **bool** |  | 

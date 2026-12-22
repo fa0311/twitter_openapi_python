@@ -38,7 +38,7 @@ class PostCreateTweetRequestFeatures(BaseModel):
     longform_notetweets_consumption_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
     longform_notetweets_inline_media_enabled: StrictBool = Field(json_schema_extra={"examples": [False]})
     longform_notetweets_rich_text_read_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
-    post_ctas_fetch_enabled: StrictBool = Field(json_schema_extra={"examples": [False]})
+    post_ctas_fetch_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
     premium_content_api_read_enabled: StrictBool = Field(json_schema_extra={"examples": [False]})
     profile_label_improvements_pcf_label_in_post_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
     responsive_web_edit_tweet_api_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
@@ -53,6 +53,7 @@ class PostCreateTweetRequestFeatures(BaseModel):
     responsive_web_grok_share_attachment_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
     responsive_web_grok_show_grok_translated_post: StrictBool = Field(json_schema_extra={"examples": [True]})
     responsive_web_jetfuel_frame: StrictBool = Field(json_schema_extra={"examples": [True]})
+    responsive_web_made_on_x_label_enabled: StrictBool = Field(json_schema_extra={"examples": [False]})
     responsive_web_nested_quote_preview_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
     responsive_web_profile_redirect_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
     responsive_web_twitter_article_tweet_consumption_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
@@ -65,7 +66,8 @@ class PostCreateTweetRequestFeatures(BaseModel):
     tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
     verified_phone_label_enabled: StrictBool = Field(json_schema_extra={"examples": [False]})
     view_counts_everywhere_api_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
-    __properties: ClassVar[List[str]] = ["articles_preview_enabled", "c9s_tweet_anatomy_moderator_badge_enabled", "communities_web_enable_tweet_community_results_fetch", "content_disclosure_ai_generated_indicator_enabled", "content_disclosure_indicator_enabled", "freedom_of_speech_not_reach_fetch_enabled", "graphql_is_translatable_rweb_tweet_is_translatable_enabled", "longform_notetweets_consumption_enabled", "longform_notetweets_inline_media_enabled", "longform_notetweets_rich_text_read_enabled", "post_ctas_fetch_enabled", "premium_content_api_read_enabled", "profile_label_improvements_pcf_label_in_post_enabled", "responsive_web_edit_tweet_api_enabled", "responsive_web_graphql_timeline_navigation_enabled", "responsive_web_grok_analysis_button_from_backend", "responsive_web_grok_analyze_button_fetch_trends_enabled", "responsive_web_grok_analyze_post_followups_enabled", "responsive_web_grok_annotations_enabled", "responsive_web_grok_community_note_auto_translation_is_enabled", "responsive_web_grok_image_annotation_enabled", "responsive_web_grok_imagine_annotation_enabled", "responsive_web_grok_share_attachment_enabled", "responsive_web_grok_show_grok_translated_post", "responsive_web_jetfuel_frame", "responsive_web_nested_quote_preview_enabled", "responsive_web_profile_redirect_enabled", "responsive_web_twitter_article_tweet_consumption_enabled", "rweb_cashtags_composer_attachment_enabled", "rweb_cashtags_enabled", "rweb_conversational_replies_downvote_enabled", "rweb_sports_post_context_enabled", "rweb_tipjar_consumption_enabled", "standardized_nudges_misinfo", "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled", "verified_phone_label_enabled", "view_counts_everywhere_api_enabled"]
+    x_elections_post_context_enabled: StrictBool = Field(json_schema_extra={"examples": [True]})
+    __properties: ClassVar[List[str]] = ["articles_preview_enabled", "c9s_tweet_anatomy_moderator_badge_enabled", "communities_web_enable_tweet_community_results_fetch", "content_disclosure_ai_generated_indicator_enabled", "content_disclosure_indicator_enabled", "freedom_of_speech_not_reach_fetch_enabled", "graphql_is_translatable_rweb_tweet_is_translatable_enabled", "longform_notetweets_consumption_enabled", "longform_notetweets_inline_media_enabled", "longform_notetweets_rich_text_read_enabled", "post_ctas_fetch_enabled", "premium_content_api_read_enabled", "profile_label_improvements_pcf_label_in_post_enabled", "responsive_web_edit_tweet_api_enabled", "responsive_web_graphql_timeline_navigation_enabled", "responsive_web_grok_analysis_button_from_backend", "responsive_web_grok_analyze_button_fetch_trends_enabled", "responsive_web_grok_analyze_post_followups_enabled", "responsive_web_grok_annotations_enabled", "responsive_web_grok_community_note_auto_translation_is_enabled", "responsive_web_grok_image_annotation_enabled", "responsive_web_grok_imagine_annotation_enabled", "responsive_web_grok_share_attachment_enabled", "responsive_web_grok_show_grok_translated_post", "responsive_web_jetfuel_frame", "responsive_web_made_on_x_label_enabled", "responsive_web_nested_quote_preview_enabled", "responsive_web_profile_redirect_enabled", "responsive_web_twitter_article_tweet_consumption_enabled", "rweb_cashtags_composer_attachment_enabled", "rweb_cashtags_enabled", "rweb_conversational_replies_downvote_enabled", "rweb_sports_post_context_enabled", "rweb_tipjar_consumption_enabled", "standardized_nudges_misinfo", "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled", "verified_phone_label_enabled", "view_counts_everywhere_api_enabled", "x_elections_post_context_enabled"]
 
     model_config = ConfigDict(
         validate_by_name=True,
@@ -128,7 +130,7 @@ class PostCreateTweetRequestFeatures(BaseModel):
             "longform_notetweets_consumption_enabled": obj.get("longform_notetweets_consumption_enabled") if obj.get("longform_notetweets_consumption_enabled") is not None else True,
             "longform_notetweets_inline_media_enabled": obj.get("longform_notetweets_inline_media_enabled") if obj.get("longform_notetweets_inline_media_enabled") is not None else False,
             "longform_notetweets_rich_text_read_enabled": obj.get("longform_notetweets_rich_text_read_enabled") if obj.get("longform_notetweets_rich_text_read_enabled") is not None else True,
-            "post_ctas_fetch_enabled": obj.get("post_ctas_fetch_enabled") if obj.get("post_ctas_fetch_enabled") is not None else False,
+            "post_ctas_fetch_enabled": obj.get("post_ctas_fetch_enabled") if obj.get("post_ctas_fetch_enabled") is not None else True,
             "premium_content_api_read_enabled": obj.get("premium_content_api_read_enabled") if obj.get("premium_content_api_read_enabled") is not None else False,
             "profile_label_improvements_pcf_label_in_post_enabled": obj.get("profile_label_improvements_pcf_label_in_post_enabled") if obj.get("profile_label_improvements_pcf_label_in_post_enabled") is not None else True,
             "responsive_web_edit_tweet_api_enabled": obj.get("responsive_web_edit_tweet_api_enabled") if obj.get("responsive_web_edit_tweet_api_enabled") is not None else True,
@@ -143,6 +145,7 @@ class PostCreateTweetRequestFeatures(BaseModel):
             "responsive_web_grok_share_attachment_enabled": obj.get("responsive_web_grok_share_attachment_enabled") if obj.get("responsive_web_grok_share_attachment_enabled") is not None else True,
             "responsive_web_grok_show_grok_translated_post": obj.get("responsive_web_grok_show_grok_translated_post") if obj.get("responsive_web_grok_show_grok_translated_post") is not None else True,
             "responsive_web_jetfuel_frame": obj.get("responsive_web_jetfuel_frame") if obj.get("responsive_web_jetfuel_frame") is not None else True,
+            "responsive_web_made_on_x_label_enabled": obj.get("responsive_web_made_on_x_label_enabled") if obj.get("responsive_web_made_on_x_label_enabled") is not None else False,
             "responsive_web_nested_quote_preview_enabled": obj.get("responsive_web_nested_quote_preview_enabled") if obj.get("responsive_web_nested_quote_preview_enabled") is not None else True,
             "responsive_web_profile_redirect_enabled": obj.get("responsive_web_profile_redirect_enabled") if obj.get("responsive_web_profile_redirect_enabled") is not None else True,
             "responsive_web_twitter_article_tweet_consumption_enabled": obj.get("responsive_web_twitter_article_tweet_consumption_enabled") if obj.get("responsive_web_twitter_article_tweet_consumption_enabled") is not None else True,
@@ -154,7 +157,8 @@ class PostCreateTweetRequestFeatures(BaseModel):
             "standardized_nudges_misinfo": obj.get("standardized_nudges_misinfo") if obj.get("standardized_nudges_misinfo") is not None else True,
             "tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled": obj.get("tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled") if obj.get("tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled") is not None else True,
             "verified_phone_label_enabled": obj.get("verified_phone_label_enabled") if obj.get("verified_phone_label_enabled") is not None else False,
-            "view_counts_everywhere_api_enabled": obj.get("view_counts_everywhere_api_enabled") if obj.get("view_counts_everywhere_api_enabled") is not None else True
+            "view_counts_everywhere_api_enabled": obj.get("view_counts_everywhere_api_enabled") if obj.get("view_counts_everywhere_api_enabled") is not None else True,
+            "x_elections_post_context_enabled": obj.get("x_elections_post_context_enabled") if obj.get("x_elections_post_context_enabled") is not None else True
         })
         return _obj
 

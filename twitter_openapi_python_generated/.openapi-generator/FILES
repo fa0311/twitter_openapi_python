@@ -579,6 +579,7 @@ docs/TweetPreviewDisplay.md
 docs/TweetPreviewDisplayCta.md
 docs/TweetPreviewDisplayCtaUrl.md
 docs/TweetPreviewDisplayTweet.md
+docs/TweetPreviewDisplayTweetReplyTo.md
 docs/TweetPreviewDisplayTweetViewCount.md
 docs/TweetPreviousCounts.md
 docs/TweetResultByRestIdData.md
@@ -1267,6 +1268,7 @@ test/test_tweet_preview_display.py
 test/test_tweet_preview_display_cta.py
 test/test_tweet_preview_display_cta_url.py
 test/test_tweet_preview_display_tweet.py
+test/test_tweet_preview_display_tweet_reply_to.py
 test/test_tweet_preview_display_tweet_view_count.py
 test/test_tweet_previous_counts.py
 test/test_tweet_result_by_rest_id_data.py
@@ -1963,6 +1965,7 @@ twitter_openapi_python_generated/models/tweet_preview_display.py
 twitter_openapi_python_generated/models/tweet_preview_display_cta.py
 twitter_openapi_python_generated/models/tweet_preview_display_cta_url.py
 twitter_openapi_python_generated/models/tweet_preview_display_tweet.py
+twitter_openapi_python_generated/models/tweet_preview_display_tweet_reply_to.py
 twitter_openapi_python_generated/models/tweet_preview_display_tweet_view_count.py
 twitter_openapi_python_generated/models/tweet_previous_counts.py
 twitter_openapi_python_generated/models/tweet_result_by_rest_id_data.py

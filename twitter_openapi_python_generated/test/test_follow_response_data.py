@@ -63,6 +63,7 @@ class TestFollowResponseData(unittest.TestCase):
                                                     element = '', ), 
                                                 confirmation = '', 
                                                 confirmation_display_type = '', 
+                                                encoded_feedback_request = '', 
                                                 feedback_type = '', 
                                                 feedback_url = '', 
                                                 has_undo_action = True, 

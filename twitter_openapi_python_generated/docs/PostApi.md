@@ -1138,7 +1138,7 @@ configuration.api_key['AcceptEncoding'] = os.environ["API_KEY"]
 with twitter_openapi_python_generated.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = twitter_openapi_python_generated.PostApi(api_client)
-    path_query_id = 'wR5Z_lEibLvkew3tF9w-Sg' # str |  (default to 'wR5Z_lEibLvkew3tF9w-Sg')
+    path_query_id = 'l4hk8uVGvR-a8kzQ4nOhPA' # str |  (default to 'l4hk8uVGvR-a8kzQ4nOhPA')
     post_create_tweet_request = twitter_openapi_python_generated.PostCreateTweetRequest() # PostCreateTweetRequest | body
 
     try:
@@ -1156,7 +1156,7 @@ with twitter_openapi_python_generated.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **path_query_id** | **str**|  | [default to &#39;wR5Z_lEibLvkew3tF9w-Sg&#39;]
+ **path_query_id** | **str**|  | [default to &#39;l4hk8uVGvR-a8kzQ4nOhPA&#39;]
  **post_create_tweet_request** | [**PostCreateTweetRequest**](PostCreateTweetRequest.md)| body | 
 
 ### Return type

@@ -31,7 +31,7 @@ class EventSummaryPromotedMetadata(BaseModel):
     """
     EventSummaryPromotedMetadata
     """ # noqa: E501
-    ad_metadata_container: EventSummaryAdMetadataContainer = Field(alias="adMetadataContainer")
+    ad_metadata_container: Optional[EventSummaryAdMetadataContainer] = Field(default=None, alias="adMetadataContainer")
     advertiser_results: UserResults
     disclosure_type: StrictStr = Field(alias="disclosureType")
     impression_id: StrictStr = Field(alias="impressionId")

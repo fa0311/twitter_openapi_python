@@ -13,6 +13,7 @@ Name | Type | Description | Notes
 **favorite_count** | **int** |  | 
 **quote_count** | **int** |  | 
 **reply_count** | **int** |  | 
+**reply_to_results** | [**TweetPreviewDisplayTweetReplyTo**](TweetPreviewDisplayTweetReplyTo.md) |  | [optional] 
 **rest_id** | **str** |  | 
 **retweet_count** | **int** |  | 
 **text** | **str** |  | 

@@ -45,7 +45,6 @@ class TestAiTrendCore(unittest.TestCase):
             return AiTrendCore(
                 category = '',
                 created_at_ms = 56,
-                hook = '',
                 name = '',
         )
         """
