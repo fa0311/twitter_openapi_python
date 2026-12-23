@@ -227,6 +227,12 @@ def trend_entries_converter(item: List[models.TimelineAddEntry]) -> List[models.
     return [x for x in item_contents(item) if isinstance(x, models.TimelineTrend)]
 
 
+def tweet_version_entries_converter(item: List[models.TimelineAddEntry]) -> List[TweetApiUtilsData]:
+    return non_nullable_list(
+        [build_tweet_api_utils(x.tweet_results) for x in item_contents(item) if isinstance(x, models.TimelineTweet)]
+    )
+
+
 def notification_entries_converter(item: List[models.TimelineAddEntry]) -> List[models.TimelineNotification]:
     return [x for x in item_contents(item) if isinstance(x, models.TimelineNotification)]
 

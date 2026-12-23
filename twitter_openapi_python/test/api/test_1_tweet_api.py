@@ -141,6 +141,12 @@ class TestTweetApi(unittest.TestCase):
         for trend in result.data.data:
             logging.info(trend.name)
 
+    def test_get_tweet_edit_history(self):
+        result = self.client.get_tweet_edit_history(tweet_id="2117123696863350816")
+        assert len(result.data.data) > 1
+        for tweet in result.data.data:
+            print_tweet(tweet)
+
 
 if __name__ == "__main__":
     unittest.main()

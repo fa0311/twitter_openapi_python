@@ -18,6 +18,7 @@ from twitter_openapi_python.utils import (
     timeline_request,
     trend_entries_converter,
     tweet_entries_converter,
+    tweet_version_entries_converter,
     user_entries_converter,
     user_result_converter,
 )
@@ -705,4 +706,28 @@ class TweetApiUtils:
             lambda e: error_check(e.data.explore_sidebar.timeline, e.errors).instructions,
             param,
             trend_entries_converter,
+        )
+
+    def get_tweet_edit_history(
+        self,
+        tweet_id: str,
+        extra_param: Optional[ParamType] = None,
+    ) -> ResponseType:
+        """Every version of an edited tweet, the latest first; empty when it was never edited."""
+        param: ParamType = {"tweetId": tweet_id}
+        if extra_param is not None:
+            param.update(extra_param)
+
+        def convert_fn(e: models.TweetEditHistoryResponse) -> List[models.InstructionUnion]:
+            results = error_check(e.data.tweet_result_by_rest_id, e.errors)
+            timeline = error_check(results.result, e.errors).edit_history_timeline.timeline
+            return [] if timeline is None else timeline.instructions
+
+        return timeline_request(
+            self.api.get_tweet_edit_history_with_http_info,
+            self.flag["TweetEditHistory"],
+            self.ct,
+            convert_fn,
+            param,
+            tweet_version_entries_converter,
         )
