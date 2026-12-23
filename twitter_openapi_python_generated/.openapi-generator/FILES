@@ -560,6 +560,10 @@ docs/TweetDetailResponse.md
 docs/TweetDetailResponseData.md
 docs/TweetEditControl.md
 docs/TweetEditControlInitial.md
+docs/TweetEditHistoryResponse.md
+docs/TweetEditHistoryResponseData.md
+docs/TweetEditHistoryResult.md
+docs/TweetEditHistoryResults.md
 docs/TweetEditPrespective.md
 docs/TweetFavoritersResponse.md
 docs/TweetFavoritersResponseData.md
@@ -1249,6 +1253,10 @@ test/test_tweet_detail_response.py
 test/test_tweet_detail_response_data.py
 test/test_tweet_edit_control.py
 test/test_tweet_edit_control_initial.py
+test/test_tweet_edit_history_response.py
+test/test_tweet_edit_history_response_data.py
+test/test_tweet_edit_history_result.py
+test/test_tweet_edit_history_results.py
 test/test_tweet_edit_prespective.py
 test/test_tweet_favoriters_response.py
 test/test_tweet_favoriters_response_data.py
@@ -1946,6 +1954,10 @@ twitter_openapi_python_generated/models/tweet_detail_response.py
 twitter_openapi_python_generated/models/tweet_detail_response_data.py
 twitter_openapi_python_generated/models/tweet_edit_control.py
 twitter_openapi_python_generated/models/tweet_edit_control_initial.py
+twitter_openapi_python_generated/models/tweet_edit_history_response.py
+twitter_openapi_python_generated/models/tweet_edit_history_response_data.py
+twitter_openapi_python_generated/models/tweet_edit_history_result.py
+twitter_openapi_python_generated/models/tweet_edit_history_results.py
 twitter_openapi_python_generated/models/tweet_edit_prespective.py
 twitter_openapi_python_generated/models/tweet_favoriters_response.py
 twitter_openapi_python_generated/models/tweet_favoriters_response_data.py

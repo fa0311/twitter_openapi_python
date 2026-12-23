@@ -22,6 +22,7 @@ from twitter_openapi_python.utils.api import (
     trend_entries_converter,
     tweet_entries_converter,
     tweet_results_converter,
+    tweet_version_entries_converter,
     user_entries_converter,
     user_or_null_converter,
     user_result_converter,

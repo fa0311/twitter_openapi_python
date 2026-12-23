@@ -129,6 +129,12 @@ class TestTweetApi(unittest.TestCase):
         """
         pass
 
+    def test_get_tweet_edit_history(self) -> None:
+        """Test case for get_tweet_edit_history
+
+        """
+        pass
+
     def test_get_user_highlights_tweets(self) -> None:
         """Test case for get_user_highlights_tweets
 
