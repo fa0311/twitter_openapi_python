@@ -15,7 +15,7 @@
 """  # noqa: E501
 
 
-__version__ = "0.1.11"
+__version__ = "0.1.12"
 
 # Define package exports
 __all__ = [
@@ -592,6 +592,10 @@ __all__ = [
     "TweetDetailResponseData",
     "TweetEditControl",
     "TweetEditControlInitial",
+    "TweetEditHistoryResponse",
+    "TweetEditHistoryResponseData",
+    "TweetEditHistoryResult",
+    "TweetEditHistoryResults",
     "TweetEditPrespective",
     "TweetFavoritersResponse",
     "TweetFavoritersResponseData",
@@ -1290,6 +1294,10 @@ from twitter_openapi_python_generated.models.tweet_detail_response import TweetD
 from twitter_openapi_python_generated.models.tweet_detail_response_data import TweetDetailResponseData as TweetDetailResponseData
 from twitter_openapi_python_generated.models.tweet_edit_control import TweetEditControl as TweetEditControl
 from twitter_openapi_python_generated.models.tweet_edit_control_initial import TweetEditControlInitial as TweetEditControlInitial
+from twitter_openapi_python_generated.models.tweet_edit_history_response import TweetEditHistoryResponse as TweetEditHistoryResponse
+from twitter_openapi_python_generated.models.tweet_edit_history_response_data import TweetEditHistoryResponseData as TweetEditHistoryResponseData
+from twitter_openapi_python_generated.models.tweet_edit_history_result import TweetEditHistoryResult as TweetEditHistoryResult
+from twitter_openapi_python_generated.models.tweet_edit_history_results import TweetEditHistoryResults as TweetEditHistoryResults
 from twitter_openapi_python_generated.models.tweet_edit_prespective import TweetEditPrespective as TweetEditPrespective
 from twitter_openapi_python_generated.models.tweet_favoriters_response import TweetFavoritersResponse as TweetFavoritersResponse
 from twitter_openapi_python_generated.models.tweet_favoriters_response_data import TweetFavoritersResponseData as TweetFavoritersResponseData
